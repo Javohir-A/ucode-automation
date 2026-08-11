@@ -1,0 +1,329 @@
+{
+  "counts": {
+    "table": 22,
+    "field": 167,
+    "menu": 8,
+    "relation": 24,
+    "role": 1,
+    "user": 1,
+    "person": 0,
+    "view": 3,
+    "layout": 2,
+    "section": 24,
+    "tab": 2,
+    "file": 0,
+    "function": 2,
+    "global_permission": 1,
+    "record_permission": 12,
+    "field_permission": 82,
+    "menu_permission": 6,
+    "view_permission": 3,
+    "action_permission": 0,
+    "view_relation_permission": 1,
+    "custom_permission": 0,
+    "automatic_filter": 0
+  },
+  "tables": [
+    {
+      "id": "5af2bfb2-6880-42ad-80c8-690e24a2523e",
+      "slug": "action_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u043d\u0430 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "4c1f5c95-1528-4462-8d8c-cd377c23f7f7",
+      "slug": "automatic_filter",
+      "label": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0444\u0438\u043b\u044c\u0442\u0440",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "53edfff0-2a31-4c73-b230-06a134afa50b",
+      "slug": "client_platform",
+      "label": "\u041a\u043b\u0438\u0435\u043d\u0442 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "ed3bf0d9-40a3-4b79-beb4-52506aa0b5ea",
+      "slug": "client_type",
+      "label": "\u0422\u0438\u043f \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "0ade55f8-c84d-42b7-867f-6418e1314e28",
+      "slug": "connections",
+      "label": "\u0421\u0432\u044f\u0437\u044c",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "c2f225b6-b6d9-4201-aa25-e648a4c1ff29",
+      "slug": "custom_error_message",
+      "label": "Custom Error",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "961a3201-65a4-452a-a8e1-7c7ba137789c",
+      "slug": "field_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u043f\u043e\u043b\u044f",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "b1896ed7-ba00-46ae-ae53-b424d2233589",
+      "slug": "file",
+      "label": "\u0424\u0430\u0439\u043b",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "1b066143-9aad-4b28-bd34-0032709e463b",
+      "slug": "global_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "d267203c-1c23-4663-a721-7a845d4b98ad",
+      "slug": "language_setting",
+      "label": "\u042f\u0437\u044b\u043a\u0438",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "08a391b2-1c78-4f3e-b84a-9d745e7d528f",
+      "slug": "menu_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u043c\u0435\u043d\u044e",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "c1669d87-332c-41ee-84ac-9fb2ac9efdd5",
+      "slug": "person",
+      "label": "Person",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "373e9aae-315b-456f-8ec3-0851cad46fbf",
+      "slug": "project",
+      "label": "\u041f\u0440\u043e\u0435\u043a\u0442",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "25698624-5491-4c39-99ec-aed2eaf07b97",
+      "slug": "record_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "1ab7fadc-1f2b-4934-879d-4e99772526ad",
+      "slug": "role",
+      "label": "\u0420\u043e\u043b\u0438",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "c5ef7f8f-f76b-4cb8-afd9-387f45d88a83",
+      "slug": "sms_template",
+      "label": "SMS Template",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "08972256-30fb-4d75-b8cf-940d8c4fc8ac",
+      "slug": "template",
+      "label": "\u0428\u0430\u0431\u043b\u043e\u043d",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "5db33db7-4524-4414-b65a-b6b8e5bba345",
+      "slug": "test_login",
+      "label": "\u041b\u043e\u0433\u0438\u043d \u0442\u0430\u0431\u043b\u0438\u0446\u0430",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "bba3dddc-5f20-449c-8ec8-37bef283c766",
+      "slug": "timezone_setting",
+      "label": "\u0427\u0430\u0441\u043e\u0432\u044b\u0435 \u043f\u043e\u044f\u0441\u0430",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "2546e042-af2f-4cef-be7c-834e6bde951c",
+      "slug": "user",
+      "label": "\u041f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0438",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "65a7936b-f3db-4401-afef-8eee77b68da3",
+      "slug": "view_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u0432\u0438\u0434",
+      "is_system": "t",
+      "soft_delete": "f"
+    },
+    {
+      "id": "074fcb3b-038d-483d-b390-ca69490fc4c3",
+      "slug": "view_relation_permission",
+      "label": "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u0434\u043b\u044f \u0441\u0432\u044f\u0437\u044c",
+      "is_system": "t",
+      "soft_delete": "f"
+    }
+  ],
+  "menus": [],
+  "relations": [
+    {
+      "id": "d522a2ac-7fb4-413d-b5bb-8d1d34b65b98",
+      "table_from": "action_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "697fbd16-97d8-4233-ab21-4ce12dd6c5c6",
+      "table_from": "automatic_filter",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "426a0cd6-958d-4317-bf23-3b4ea4720e53",
+      "table_from": "client_type",
+      "table_to": "client_platform",
+      "type": "Many2Many"
+    },
+    {
+      "id": "65a2d42f-5479-422f-84db-1a98547dfa04",
+      "table_from": "connections",
+      "table_to": "client_type",
+      "type": "Many2One"
+    },
+    {
+      "id": "8283449e-7978-4e75-83d6-1b6f3a194683",
+      "table_from": "field_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "df8b1c3b-7f1a-43f4-8368-b37f191c888d",
+      "table_from": "file",
+      "table_to": "specialities",
+      "type": "Many2One"
+    },
+    {
+      "id": "ccc39e6d-f3f6-43b0-82f3-eee3044d25f8",
+      "table_from": "file",
+      "table_to": "patients",
+      "type": "Many2One"
+    },
+    {
+      "id": "89afc0b2-431b-4243-a22f-53539f50deff",
+      "table_from": "file",
+      "table_to": "news",
+      "type": "Many2One"
+    },
+    {
+      "id": "f24802bc-f72f-4195-b44c-a152c9fa9f28",
+      "table_from": "global_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "3f21b211-deaf-4869-8558-31a9359411e9",
+      "table_from": "menu_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "a94917b8-782d-4355-aec2-d65d7efe2630",
+      "table_from": "person",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "2da35b3e-1f94-46e6-aa6a-f5ead4d7bb37",
+      "table_from": "person",
+      "table_to": "client_type",
+      "type": "Many2One"
+    },
+    {
+      "id": "82e93baf-2e02-432a-942b-2c93cbe26b89",
+      "table_from": "record_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "ca008469-cfe2-4227-86db-efdf69680310",
+      "table_from": "role",
+      "table_to": "client_platform",
+      "type": "Many2One"
+    },
+    {
+      "id": "8ab28259-800d-4079-8572-a0f033d70e35",
+      "table_from": "role",
+      "table_to": "client_type",
+      "type": "Many2One"
+    },
+    {
+      "id": "79bdd075-eef0-48d1-b763-db8dfd819043",
+      "table_from": "test_login",
+      "table_to": "client_type",
+      "type": "Many2One"
+    },
+    {
+      "id": "e03071ed-a3e1-417d-a654-c0998a7c74bc",
+      "table_from": "user",
+      "table_to": "client_platform",
+      "type": "Many2One"
+    },
+    {
+      "id": "63b54109-5476-43c1-bf26-24e2266a33f0",
+      "table_from": "user",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "c168f2df-c6a2-4921-8c56-56e708a8d766",
+      "table_from": "user",
+      "table_to": "timezone_setting",
+      "type": "Many2One"
+    },
+    {
+      "id": "8f123dec-dfe4-4b89-956c-f607c84a84bd",
+      "table_from": "user",
+      "table_to": "client_type",
+      "type": "Many2One"
+    },
+    {
+      "id": "9be077e7-d2e1-459a-a54b-04cb2a65c552",
+      "table_from": "user",
+      "table_to": "language_setting",
+      "type": "Many2One"
+    },
+    {
+      "id": "65244ef6-538d-405e-8a08-d84cc7e9e7ec",
+      "table_from": "view",
+      "table_to": "view_permission",
+      "type": "Many2One"
+    },
+    {
+      "id": "e1530f57-ea8f-42be-98d3-011649f92ba1",
+      "table_from": "view_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    },
+    {
+      "id": "158213ef-f38d-4c0d-b9ec-815e4d27db7e",
+      "table_from": "view_relation_permission",
+      "table_to": "role",
+      "type": "Many2One"
+    }
+  ]
+}

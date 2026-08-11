@@ -1,0 +1,12 @@
+# Official sources are cloned locally during setup and keep their own history.
+ucode_repos/
+
+# Project-specific Knative repositories are cloned separately.
+backendchapter-main/
+backendchapter-payment-service/
+
+# Never commit runtime credentials.
+.env
+.env.*
+*.token
+*.jwt
