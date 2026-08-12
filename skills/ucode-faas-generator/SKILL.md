@@ -1,8 +1,10 @@
 ---
 name: ucode-faas-generator
 description: >-
-  Skill for rapidly generating, refactoring, and testing Go serverless functions (FaaS)
-  and CRUD operations for Ucode platform using ucode_sdk with errResp logging.
+  Generate, refactor, secure, and test Go serverless functions (FaaS) and CRUD
+  operations for Ucode using ucode_sdk with errResp logging. Use for Ucode
+  functions, custom endpoints, table CRUD, authentication context, roles,
+  permissions, record scope, or authorization testing.
 ---
 
 # Ucode FaaS Function & Unit Test Generator Skill
@@ -34,11 +36,17 @@ if err != nil {
 1. **Analyze Function Purpose**:
    - Identify target tables and fields (`ucodeSdk.Items("table_slug")`).
    - Extract input parameters from `req.Data` or `req.Request.Data`.
+   - For roles, permissions, record scope, menus, or custom endpoints, read
+     [`../../docs/11_UCODE_PERMISSIONS_AND_RBAC.md`](../../docs/11_UCODE_PERMISSIONS_AND_RBAC.md)
+     completely before changing code.
 
 2. **Refactor / Standardize Handler**:
    - Ensure `FunctionRequest` signature (`models.FunctionRequest`) is used.
    - Enforce `errResp` logging with `req.Logger.Error().Interface("errResp", errResp)`.
    - Handle empty inputs and missing data gracefully.
+   - Build caller identity only from trusted authenticated context.
+   - Authorize every method/action and apply record scope in its query.
+   - Deny unknown methods and missing assignments by default.
 
 3. **Generate Unit & Integration Tests**:
    - Create `[function_name]_test.go` adjacent to the function file.

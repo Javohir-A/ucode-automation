@@ -12,6 +12,9 @@ Before reading or changing a Ucode project, the agent must:
    the equivalent source-project context and a separate source token if needed.
 2. Read `docs/01_PROJECT_SETUP.md` and
    `docs/10_REPOSITORY_DRIVEN_UCODE_AUTOMATION.md`.
+   For authentication, role, permission, menu visibility, access-control, or
+   custom-function authorization work, also read
+   `docs/11_UCODE_PERMISSIONS_AND_RBAC.md` completely.
 3. Create `ucode_repos/` at the repository root and clone or update the
    official Ucode repositories listed in the setup guide.
 4. Validate the token with a read-only request before any mutation.
@@ -47,3 +50,16 @@ Use sources in this order:
 
 If the repositories and the live platform disagree, stop and report the
 version mismatch instead of guessing.
+
+## Permission safety
+
+- Treat frontend routes, hidden menus, disabled buttons, and browser-side
+  permission checks as presentation, never as backend authorization.
+- Derive caller identity only from authenticated platform context or verified
+  token claims. Never trust query/body/object data for caller `user_id`,
+  `role_id`, or `client_type_id`.
+- Require an explicit operation permission and record-scope decision for every
+  custom endpoint or function method. Deny unknown methods and missing
+  assignments by default.
+- Verify permission changes with direct allowed and denied API tests; a UI
+  check alone is insufficient.
