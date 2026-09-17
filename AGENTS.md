@@ -14,7 +14,13 @@ Before reading or changing a Ucode project, the agent must:
    `docs/10_REPOSITORY_DRIVEN_UCODE_AUTOMATION.md`.
    For authentication, role, permission, menu visibility, access-control, or
    custom-function authorization work, also read
-   `docs/11_UCODE_PERMISSIONS_AND_RBAC.md` completely.
+   `docs/11_UCODE_PERMISSIONS_AND_RBAC.md` completely. For explicitly
+   authorized direct-database permission verification or repair, also read
+   `docs/12_PERMISSION_DATABASE_VERIFICATION.md` completely. For view names,
+   localized labels, or view metadata repair, also read
+   `docs/13_VIEW_LOCALIZATION.md` completely. For connection-derived table
+   filtering or view-independent data APIs, also read
+   `docs/14_CONNECTION_SCOPED_TABLE_APIS.md` completely.
 3. Create `ucode_repos/` at the repository root and clone or update the
    official Ucode repositories listed in the setup guide.
 4. Validate the token with a read-only request before any mutation.
@@ -36,6 +42,12 @@ Admin API automation that does not use the database directly.
   settings unless the user explicitly approves data and relation loss.
 - Do not create, copy, rename, or delete Ucode system tables.
 - Verify every mutation with a fresh GET request.
+- A UI success notification is not proof of persistence. For direct-database
+  permission work, re-read the exact rows in a new read-only transaction and
+  compare them with a fresh API response. Stop and report any mismatch.
+- Never identify a permission field by display label or row position alone.
+  Resolve and mutate by immutable role ID, table slug, field ID, and the
+  existing permission-row ID, with an exact affected-row check.
 - Never print, save, commit, or place bearer tokens in command history or docs.
 
 ## Source priority

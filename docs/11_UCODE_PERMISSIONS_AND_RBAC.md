@@ -271,6 +271,13 @@ Driver:           WHERE driver_id = principal.user_id
 Admin:            no scope predicate only after explicit ALL authorization
 ```
 
+For generated PostgreSQL table reads, Ucode can derive this predicate from an
+authenticated login connection using `record_permission.is_have_condition`
+and an `automatic_filter` rule. This avoids duplicating ordinary list APIs in
+custom FaaS code. Follow `14_CONNECTION_SCOPED_TABLE_APIS.md`; do not assume
+the same runtime behavior for mutations without inspecting and testing the
+deployed version.
+
 Resolve assignments from authoritative tables or services. Missing user,
 branch, relationship, or warehouse assignment must return no data or `403`,
 never all data.
@@ -327,8 +334,11 @@ For every Ucode permission task:
 8. Build an explicit current/desired matrix before mutation.
 9. Snapshot every affected object.
 10. Send the smallest official mutation and verify with a fresh GET.
-11. Test with at least one allowed and one denied user through direct APIs.
-12. Report changes, preserved state, and any enforcement uncertainty.
+11. If direct PostgreSQL verification or repair is explicitly authorized,
+    follow `12_PERMISSION_DATABASE_VERIFICATION.md`; do not infer persistence
+    from a UI success notification.
+12. Test with at least one allowed and one denied user through direct APIs.
+13. Report changes, preserved state, and any enforcement uncertainty.
 
 Never write bearer tokens, cookies, passwords, or customer-specific IDs into
 this reusable guide.
